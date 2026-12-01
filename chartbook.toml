@@ -8,7 +8,7 @@ repo_url = "https://github.com/hw-finm-32800/hw0"
 readme = "./README.md"
 copyright = "2026"
 os_compatibility = ["Windows", "Linux", "macOS"]
-requires_chartbook = ">=0.4.0"
+requires_chartbook = ">=0.6.0"
 
 [notebooks]
 
